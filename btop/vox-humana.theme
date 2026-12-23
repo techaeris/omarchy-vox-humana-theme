@@ -1,0 +1,87 @@
+# Vox Humana — btop Telemetry Theme
+# Base (#201713 / #18110E), Frame (#2D211A), Foreground (#E5DAC5),
+# Muted (#9F9F9E) -> Foreground (#E5DAC5) -> Accent (#E5A221 / #C85A3C) gradients.
+
+# Main background
+theme[main_bg]="#201713"
+
+# Main text color
+theme[main_fg]="#E5DAC5"
+
+# Title color for boxes
+theme[title]="#E5DAC5"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#E5A221"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#5B3321"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#F2E8D5"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#9F9F9E"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#E5DAC5"
+
+# Background color of the percentage meters
+theme[meter_bg]="#18110E"
+
+# Misc colors for processes box including mini cpu graphs and details text
+theme[proc_misc]="#C85A3C"
+
+# CPU, Memory/Disk, Network, Proc box outline colors
+theme[cpu_box]="#2D211A"
+theme[mem_box]="#2D211A"
+theme[net_box]="#2D211A"
+theme[proc_box]="#2D211A"
+
+# Box divider line and small boxes line color
+theme[div_line]="#2D211A"
+
+# Temperature / GPU thermal graph colors
+theme[temp_start]="#9F9F9E"
+theme[temp_mid]="#E5DAC5"
+theme[temp_end]="#C85A3C"
+
+# CPU / GPU utilization graph colors
+theme[cpu_start]="#9F9F9E"
+theme[cpu_mid]="#E5DAC5"
+theme[cpu_end]="#E5A221"
+
+# Mem/Disk free meter
+theme[free_start]="#2D211A"
+theme[free_mid]="#9F9F9E"
+theme[free_end]="#E5DAC5"
+
+# Mem/Disk cached meter
+theme[cached_start]="#9F9F9E"
+theme[cached_mid]="#E5DAC5"
+theme[cached_end]="#E5A221"
+
+# Mem/Disk available meter
+theme[available_start]="#9F9F9E"
+theme[available_mid]="#E5DAC5"
+theme[available_end]="#E5A221"
+
+# Mem/Disk used meter
+theme[used_start]="#9F9F9E"
+theme[used_mid]="#E5DAC5"
+theme[used_end]="#C85A3C"
+
+# Download graph colors
+theme[download_start]="#9F9F9E"
+theme[download_mid]="#E5DAC5"
+theme[download_end]="#E5A221"
+
+# Upload graph colors
+theme[upload_start]="#9F9F9E"
+theme[upload_mid]="#E5DAC5"
+theme[upload_end]="#C85A3C"
+
+# Process box color gradient
+theme[process_start]="#9F9F9E"
+theme[process_mid]="#E5DAC5"
+theme[process_end]="#E5A221"
